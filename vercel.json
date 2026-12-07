@@ -1,0 +1,363 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "buildCommand": "",
+  "installCommand": "",
+  "outputDirectory": "site",
+  "framework": null,
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/:path+/",
+      "has": [{ "type": "host", "value": "www.mahoneydigital.net" }],
+      "destination": "https://mahoneydigital.net/:path+",
+      "permanent": true
+    },
+    {
+      "source": "/",
+      "has": [{ "type": "host", "value": "www.mahoneydigital.net" }],
+      "destination": "https://mahoneydigital.net/",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "www.mahoneydigital.net" }],
+      "destination": "https://mahoneydigital.net/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path+/",
+      "destination": "/:path+",
+      "permanent": true
+    },
+    {
+      "source": "/plans",
+      "destination": "/care-plans",
+      "permanent": false
+    },
+    {
+      "source": "/plans/",
+      "destination": "/care-plans",
+      "permanent": false
+    },
+    {
+      "source": "/plans/essential-care",
+      "destination": "/care-plans",
+      "permanent": false
+    },
+    {
+      "source": "/plans/growth-partner",
+      "destination": "/care-plans",
+      "permanent": false
+    },
+    {
+      "source": "/plans/signature-alliance",
+      "destination": "/care-plans",
+      "permanent": false
+    },
+    {
+      "source": "/plans/essential-care.html",
+      "destination": "/care-plans",
+      "permanent": false
+    },
+    {
+      "source": "/plans/growth-partner.html",
+      "destination": "/care-plans",
+      "permanent": false
+    },
+    {
+      "source": "/plans/signature-alliance.html",
+      "destination": "/care-plans",
+      "permanent": false
+    },
+    {
+      "source": "/examples/summit-comfort-hvac/reviews",
+      "destination": "/examples/summit-comfort-hvac",
+      "permanent": false
+    },
+    {
+      "source": "/examples/summit-comfort-hvac/reviews.html",
+      "destination": "/examples/summit-comfort-hvac",
+      "permanent": false
+    },
+    {
+      "source": "/examples/heritage-home-partners/reviews",
+      "destination": "/examples/heritage-home-partners",
+      "permanent": false
+    },
+    {
+      "source": "/examples/heritage-home-partners/reviews.html",
+      "destination": "/examples/heritage-home-partners",
+      "permanent": false
+    }
+  ],
+  "rewrites": [
+    {
+      "source": "/apps",
+      "destination": "/apps/index.html"
+    },
+    {
+      "source": "/apps/",
+      "destination": "/apps/index.html"
+    },
+    {
+      "source": "/apps/milemark",
+      "destination": "/apps/milemark/index.html"
+    },
+    {
+      "source": "/apps/milemark/",
+      "destination": "/apps/milemark/index.html"
+    },
+    {
+      "source": "/apps/milemark/privacy",
+      "destination": "/apps/milemark/privacy/index.html"
+    },
+    {
+      "source": "/apps/milemark/privacy/",
+      "destination": "/apps/milemark/privacy/index.html"
+    },
+    {
+      "source": "/apps/midlife-balance",
+      "destination": "/apps/midlife-balance/index.html"
+    },
+    {
+      "source": "/apps/midlife-balance/",
+      "destination": "/apps/midlife-balance/index.html"
+    },
+    {
+      "source": "/apps/midlife-balance/privacy",
+      "destination": "/apps/midlife-balance/privacy/index.html"
+    },
+    {
+      "source": "/apps/midlife-balance/privacy/",
+      "destination": "/apps/midlife-balance/privacy/index.html"
+    },
+    {
+      "source": "/thank-you/",
+      "destination": "/thank-you.html"
+    },
+    {
+      "source": "/pay",
+      "destination": "/pay/index.html"
+    },
+    {
+      "source": "/pay/",
+      "destination": "/pay/index.html"
+    },
+    {
+      "source": "/pay/thanks",
+      "destination": "/pay/thanks/index.html"
+    },
+    {
+      "source": "/pay/thanks/",
+      "destination": "/pay/thanks/index.html"
+    },
+    {
+      "source": "/websites",
+      "destination": "/websites/index.html"
+    },
+    {
+      "source": "/websites/",
+      "destination": "/websites/index.html"
+    },
+    {
+      "source": "/work",
+      "destination": "/work/index.html"
+    },
+    {
+      "source": "/work/",
+      "destination": "/work/index.html"
+    },
+    {
+      "source": "/care-plans",
+      "destination": "/care-plans/index.html"
+    },
+    {
+      "source": "/care-plans/",
+      "destination": "/care-plans/index.html"
+    },
+    {
+      "source": "/ai-services",
+      "destination": "/ai-services/index.html"
+    },
+    {
+      "source": "/ai-services/",
+      "destination": "/ai-services/index.html"
+    },
+    {
+      "source": "/contact",
+      "destination": "/contact/index.html"
+    },
+    {
+      "source": "/contact/",
+      "destination": "/contact/index.html"
+    },
+    {
+      "source": "/tech-help",
+      "destination": "/tech-help/index.html"
+    },
+    {
+      "source": "/tech-help/",
+      "destination": "/tech-help/index.html"
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy/index.html"
+    },
+    {
+      "source": "/privacy/",
+      "destination": "/privacy/index.html"
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/privacy/index.html"
+    },
+    {
+      "source": "/privacy-policy/",
+      "destination": "/privacy/index.html"
+    },
+    {
+      "source": "/blog",
+      "destination": "/blog/index.html"
+    },
+    {
+      "source": "/blog/",
+      "destination": "/blog/index.html"
+    },
+    {
+      "source": "/blog/google-business-profile-costing-you-calls",
+      "destination": "/blog/google-business-profile-costing-you-calls.html"
+    },
+    {
+      "source": "/blog/website-vs-facebook-page",
+      "destination": "/blog/website-vs-facebook-page.html"
+    },
+    {
+      "source": "/blog/website-costing-you-calls-checklist",
+      "destination": "/blog/website-costing-you-calls-checklist.html"
+    },
+    {
+      "source": "/blog/website-refresh-vs-rebuild",
+      "destination": "/blog/website-refresh-vs-rebuild.html"
+    },
+    {
+      "source": "/blog/ai-answer-leads-faster-small-business",
+      "destination": "/blog/ai-answer-leads-faster-small-business.html"
+    },
+    {
+      "source": "/examples/castos-auto-repair",
+      "destination": "/examples/castos-auto-repair/index.html"
+    },
+    {
+      "source": "/examples/castos-auto-repair/",
+      "destination": "/examples/castos-auto-repair/index.html"
+    },
+    {
+      "source": "/examples/riverside-lawn",
+      "destination": "/examples/riverside-lawn/index.html"
+    },
+    {
+      "source": "/examples/riverside-lawn/",
+      "destination": "/examples/riverside-lawn/index.html"
+    },
+    {
+      "source": "/examples/summit-comfort-hvac",
+      "destination": "/examples/summit-comfort-hvac/index.html"
+    },
+    {
+      "source": "/examples/summit-comfort-hvac/",
+      "destination": "/examples/summit-comfort-hvac/index.html"
+    },
+    {
+      "source": "/examples/heritage-home-partners",
+      "destination": "/examples/heritage-home-partners/index.html"
+    },
+    {
+      "source": "/examples/heritage-home-partners/",
+      "destination": "/examples/heritage-home-partners/index.html"
+    },
+    {
+      "source": "/examples/the-drain-doctor",
+      "destination": "/examples/the-drain-doctor/index.html"
+    },
+    {
+      "source": "/examples/the-drain-doctor/",
+      "destination": "/examples/the-drain-doctor/index.html"
+    }
+  ],
+  "headers": [
+    {
+      "source": "/examples/castos-auto-repair/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/examples/the-drain-doctor/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Frame-Options",
+          "value": "DENY"
+        },
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Strict-Transport-Security",
+          "value": "max-age=63072000; includeSubDomains; preload"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=(), payment=(), usb=(), magnetometer=(), gyroscope=(), accelerometer=(), browsing-topics=()"
+        },
+        {
+          "key": "Cross-Origin-Opener-Policy",
+          "value": "same-origin"
+        }
+      ]
+    },
+    {
+      "source": "/",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://va.vercel-scripts.com https://connect.facebook.net https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https://www.google-analytics.com https://www.facebook.com https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://www.google.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://formsubmit.co https://va.vercel-scripts.com https://www.facebook.com https://connect.facebook.net https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://www.google.com https://google.com; form-action 'self' https://formsubmit.co; frame-src https://td.doubleclick.net https://www.googletagmanager.com; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
+        }
+      ]
+    },
+    {
+      "source": "/((?:websites|tune-ups|care-plans|care-add-ons|local-search|plans/which-plan|ai-services|work|contact|tech-help|blog|privacy|thank-you|google-business-profile-help-chillicothe|contractor-websites-chillicothe)(?:/.*)?)?",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://va.vercel-scripts.com https://connect.facebook.net https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://www.google.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com; img-src 'self' data: https://www.google-analytics.com https://www.facebook.com https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://www.google.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://formsubmit.co https://va.vercel-scripts.com https://www.facebook.com https://connect.facebook.net https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://www.google.com https://google.com; form-action 'self' https://formsubmit.co; frame-src https://td.doubleclick.net https://www.googletagmanager.com; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
+        }
+      ]
+    },
+    {
+      "source": "/((?!(?:websites|tune-ups|care-plans|care-add-ons|local-search|plans/which-plan|ai-services|work|contact|tech-help|blog|privacy|thank-you|google-business-profile-help-chillicothe|contractor-websites-chillicothe)(?:/|$)).+)",
+      "headers": [
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com https://cdnjs.cloudflare.com https://va.vercel-scripts.com https://connect.facebook.net https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://www.google.com; style-src 'self' 'unsafe-inline' https://cdnjs.cloudflare.com https://fonts.googleapis.com; font-src 'self' data: https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: https:; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://formsubmit.co https://va.vercel-scripts.com https://www.facebook.com https://connect.facebook.net https://www.googletagmanager.com https://www.googleadservices.com https://googleads.g.doubleclick.net https://ad.doubleclick.net https://www.google.com https://google.com; form-action 'self' https://formsubmit.co; frame-src 'self' https://td.doubleclick.net https://www.googletagmanager.com https://www.google.com https://maps.google.com https://www.openstreetmap.org; frame-ancestors 'none'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="3.61in" height="2.11in" viewBox="0 0 1083 633">
+  <!-- Background - pure white to match back -->
+  <rect width="1083" height="633" fill="#ffffff"/>
+  
+  <!-- Bottom accent bar -->
+  <rect y="617" width="1083" height="16" fill="#0d9488"/>
+  
+  <!-- Logo mark -->
+  <rect x="72" y="230" width="110" height="110" rx="22" fill="#0b1120"/>
+  <text x="127" y="302" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="58" font-weight="700" fill="#ffffff">M</text>
+  
+  <!-- Brand name -->
+  <text x="210" y="255" font-family="Inter, system-ui, sans-serif" font-size="38" font-weight="700" fill="#0b1120">Mahoney Digital</text>
+  
+  <!-- Service line -->
+  <text x="210" y="300" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#475569">Website design for local businesses</text>
+  
+  <!-- Veteran line -->
+  <text x="210" y="340" font-family="Inter, system-ui, sans-serif" font-size="13" font-weight="500" fill="#0f766e">Veteran-Owned</text>
+</svg>

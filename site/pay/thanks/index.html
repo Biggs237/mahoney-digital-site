@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- md:head -->
+    <title>Payment Received | Mahoney Digital</title>
+    <meta name="description" content="Payment received. Stripe will email your receipt, and we will follow up with next steps within one business day.">
+    <meta name="robots" content="noindex">
+    <meta property="og:title" content="Payment Received | Mahoney Digital">
+    <meta property="og:description" content="Payment received. Stripe will email your receipt, and we will follow up with next steps within one business day.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Mahoney Digital">
+    <meta property="og:image" content="https://mahoneydigital.net/assets/images/og-image.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2217%22 fill=%22%230b1120%22/><text x=%2250%22 y=%2265%22 font-size=%2258%22 font-family=%22Inter, system-ui, sans-serif%22 font-weight=%22700%22 fill=%22white%22 text-anchor=%22middle%22>M</text></svg>">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"></noscript>
+    <link rel="stylesheet" href="/assets/site.css">
+    <link rel="stylesheet" href="/assets/chatbot.css" media="print" onload="this.media='all'">
+    <style>:root{--ink:#0b1120;--brand:#0d9488;--brand-dark:#0f766e;--cream:#f8f6f1}
+body{font-family:'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background-color:#f8f6f1}
+.heading-font{font-family:'Space Grotesk','Inter',system-ui,sans-serif;font-weight:600;letter-spacing:-0.025em}
+.nav-link{transition:color .2s ease}.nav-link:hover{color:#0d9488}
+.btn-primary{background:linear-gradient(135deg,#0f766e 0%,#0d9488 100%)}
+.btn-primary:hover{background:linear-gradient(135deg,#0b1120 0%,#0f766e 100%)}
+.text-gradient{background:linear-gradient(135deg,#5eead4 0%,#2dd4bf 50%,#fbbf24 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.nav-xl{display:none}@media (min-width:1280px){.nav-xl{display:inline}}
+@media (max-width:1023px){body.has-mobile-cta{padding-bottom:5.5rem}.safe-bottom{padding-bottom:max(10px,env(safe-area-inset-bottom))}}
+@font-face{font-family:"MD Icons";font-style:normal;font-weight:900;font-display:block;src:url(data:font/woff2;base64,d09GMgABAAAAAAYIAAoAAAAADBQAAAW+AwUDAAAAAAAAAAAAAAAAAAAAAAAAAAAABmAAfAqQDI0PATYCJAMuCxwABCAFgxgHIBvKCQAeCTaucf3qlBTEw7dp89joAnEg5kRqIrBbJxVzcorceeJVMZoTEWrfyX9/gaqdP1pr9U2wKEk0ExKpU8rs3J/M4ctjmkySuIVCiXuIWISIh0yoHxq2jRCLDDYWfuppfQG7ByEGRXmHUJABMgXoPaLekMQ7zQYiFUZoDO9FV334QNxB05v9crceyF36AwIgXeUgkAmAAVCABBSE/o8QpgFWYlAIC5qD44PvBcuD+4O3gz+83PR6/5v99SBoCpb4AmX0m+it0Wuj50ePiu4cXWieYRynuhCKx4wrmZ6JYPgZlGE/a0gZiEwzdLNCISQyZDQrKipsWNAy0iY0a6mJjy1oHU8viyueWo6IO8EhZarPqkmFlNoqjX6LU3SZG0ytFJFSa4Xqg3FNqKgMN4Q7hJKVG/02XZxClVhAJdH1MkQG2LlZNMykm1IrOdMn5h+Q2W8SDeoE8yq30euGizzVnw97oj0b8sixuWNZgowQVURUZim3nLRX2k731CHZIr3F4YH3nTfbO1zbW9ZVWkVkMZf4dKvkF3OSFZYzWt1BpCLBIdsSA85SuzNFl0rQtTXZUdBF7nS60Gyw7E3WJtZ1FrmolyYnkA6LqzKAfBFP3qE+63DO4U5yyC6qC3fn+Yt12W4s2Z5UlbsjudauYE0SAIxm8VvKcSeUqSbxWSsEV9h4d4JiAJjCfPS2KkysznPKdrsuO1NqIPX5Jgey6gvMsrN4b4qIQ7apvnxtaqCvyO2mIoed28AXxs2EOf0WX1EW0DRP9fWO57OQ4RuK9rTiWiW3szilumCAHHa36ttd9uY5rZXlCQ6B8ueahMC2urmuv8jdozk5Z0unC/3uaM/63OpwLjPQdV3B5US61VIy5YoKjSfb9y1OG7VtTGE0pzuPR2Hk200dMnyIU4ZLrZQmd5Idqi/XkWC7PfEIqbLoUiG1tkr79ihXUpUpt41Dyu0T5U6vZhPthOY1g9lbjyqzuWrtWmzAqLaZNp0//kQrQSsAKi7vtOkILpo+jQdqw/L7I57HL9i4cbRpTpTHE/Wc0DwJA67iiV0xxz506bIZNkk/6bdpsy4Wxj9dnTnOO82RDQgAS4raboo5E9j+2yf/HzQ4b0LdyIiCYcP78Mlv2wNnYja1LXoPABCBbMc039iZqvQaMmRYWHgE23aMuw6Bn3Qbu1NZ1X6SZO1XtF/F5RqbTqOxY3512dmVO48+Vd53wunms7twre0u9+CedLc57PNLnAP60yO8LT9EtSW8x4AB9AyzLehpwzE2Tqs+fozmqabs7EupzdVOnrRofajFMvTZk5IoD3ii3KegaNPY5FrGxY3tWBqvbfIN3FfC077cSnHxRJAWrtz/psmmxnMfiZZqbOwmN5u+BuojvtyCyWIxtRa2i13oxAj7GfQue2ojA5s3Hyh7Cwq/qDByp4zelqGfaJMj0ZUhHk8Xfh3vkicBuD7O7sLXLZx3vFV95pG7y2UnMGtsI5tOzeVVnCee681ZlXpat0FvfFCbDumRkenptb7eVmDgS+jxc4/I1VNyYkUQxJ9MKeyrHh7SuNGLNmv/39gUbvMSroxWydz9U4Vw1SqW8MJqffEtGbPKjMEDSumkj4v584IeztD71VX0NR5cdZNv7ivzLzGWVVXzjSVc5+8NxR+TiNsNAAJKqMLi5K8Wu6I7vIkwGgD48cOZi+d718fgl7tABJBSgT/ZHIP7Y7oJguioihvkEsytmWmXIooOysAmFbBDl3LEmuVjLEsI4rxwRqEgIZFAC9DjhWa0iDegMiVeoRPzxofg4kOZxIG3CqOBxNGducxjOQuYzlSmsYhMCphIIZn0Yi5zrK27spTJLGSaPR+WrySTVpG0QMdOw+u2WUxnkjba8dTQe3IjWtKIpmhMZgELmZ6JMbWW1LxSkw6FWndq0/WW7zHc1SYuybS+HZmrZBbGDsZZrfaXsmGugkit/muSAAA=) format("woff2")}.fas,.fa-solid{font-family:"MD Icons";font-weight:900;font-style:normal;font-variant:normal;display:inline-block;line-height:1;text-rendering:auto;-webkit-font-smoothing:antialiased}.fa-arrow-left::before{content:"\f060"}.fa-arrow-right::before{content:"\f061"}.fa-bars::before{content:"\f0c9"}.fa-check::before{content:"\f00c"}.fa-comment-dots::before{content:"\f4ad"}.fa-comments::before{content:"\f086"}.fa-envelope::before{content:"\f0e0"}.fa-pen-nib::before{content:"\f5ad"}.fa-phone::before{content:"\f095"}.fa-phone-volume::before{content:"\f2a0"}.fa-wrench::before{content:"\f0ad"}.fa-xmark::before{content:"\f00d"}</style>
+    <!-- /md:head -->
+</head>
+<body class="bg-cream text-ink-muted min-h-screen flex flex-col has-mobile-cta">
+    <!-- md:nav -->
+    <a href="#main" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-[200] focus:bg-white focus:px-4 focus:py-2 focus:rounded-xl">Skip to content</a>
+    <nav class="bg-white/95 backdrop-blur-md border-b border-cream-dark sticky top-0 z-50" aria-label="Main">
+        <div class="max-w-6xl mx-auto px-5 md:px-6 h-16 md:h-20 flex justify-between items-center gap-4">
+            <a href="/" class="flex items-center gap-x-3 leading-none">
+                <svg width="36" height="36" viewBox="0 0 256 256" class="w-8 h-8 md:w-9 md:h-9 block shrink-0" aria-hidden="true"><rect x="16" y="16" width="224" height="224" rx="44" fill="#0b1120"/><text x="128" y="168" font-family="Inter, system-ui, sans-serif" font-size="128" font-weight="700" fill="#ffffff" text-anchor="middle" letter-spacing="-0.06em">M</text></svg>
+                <span class="font-semibold text-xl md:text-2xl tracking-tighter text-ink whitespace-nowrap">Mahoney Digital</span>
+            </a>
+            <div class="hidden lg:flex items-center gap-x-4 xl:gap-x-6 text-sm whitespace-nowrap">
+                <a href="/websites" class="nav-link font-medium text-slate-600">Websites</a>
+                <a href="/tune-ups" class="nav-link font-medium text-slate-600">Tune-Ups</a>
+                <a href="/care-plans" class="nav-link font-medium text-slate-600">Monthly Care</a>
+                <a href="/local-search" class="nav-link font-medium text-slate-600 nav-xl">Local Search</a>
+                <a href="/ai-services" class="nav-link font-medium text-slate-600">Lead Tools</a>
+                <a href="/work" class="nav-link font-medium text-slate-600">Work</a>
+                <a href="/blog" class="nav-link font-medium text-slate-600">Blog</a>
+                <a href="tel:+17405308790" class="font-semibold text-ink hover:text-brand-dark whitespace-nowrap"><i class="fas fa-phone text-xs mr-1" aria-hidden="true"></i>(740) 530-8790</a>
+                <a href="/contact" class="btn-primary inline-flex px-4 py-2 text-sm font-semibold rounded-2xl text-white shadow-md shadow-brand/20 whitespace-nowrap">Get a quote</a>
+            </div>
+            <button type="button" id="mobile-menu-button" class="lg:hidden w-10 h-10 flex items-center justify-center text-slate-700" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+                <i class="fas fa-bars text-xl" id="menu-icon" aria-hidden="true"></i>
+            </button>
+        </div>
+    </nav>
+    <div id="mobile-menu" class="hidden lg:hidden fixed inset-0 z-[100]" role="dialog" aria-modal="true" aria-label="Menu">
+        <button type="button" id="mobile-menu-backdrop" class="absolute inset-0 bg-black/40" aria-label="Close menu"></button>
+        <div class="relative bg-white w-full shadow-xl border-b border-cream-dark mt-16">
+            <div class="px-5 py-5 flex flex-col gap-1 text-[15px] max-w-6xl mx-auto">
+                <a href="/websites" class="mobile-nav-link py-3.5 px-2 font-medium text-slate-700 rounded-xl">Websites</a>
+                <a href="/tune-ups" class="mobile-nav-link py-3.5 px-2 font-medium text-slate-700 rounded-xl">Tune-Ups</a>
+                <a href="/care-plans" class="mobile-nav-link py-3.5 px-2 font-medium text-slate-700 rounded-xl">Monthly Care</a>
+                <a href="/local-search" class="mobile-nav-link py-3.5 px-2 font-medium text-slate-700 rounded-xl">Local Search</a>
+                <a href="/ai-services" class="mobile-nav-link py-3.5 px-2 font-medium text-slate-700 rounded-xl">Lead Tools</a>
+                <a href="/work" class="mobile-nav-link py-3.5 px-2 font-medium text-slate-700 rounded-xl">Work</a>
+                <a href="/blog" class="mobile-nav-link py-3.5 px-2 font-medium text-slate-700 rounded-xl">Blog</a>
+                <a href="/contact" class="mobile-nav-link py-3.5 px-2 font-medium text-slate-700 rounded-xl">Contact</a>
+                <a href="tel:+17405308790" class="mt-3 text-center py-3.5 rounded-2xl border border-slate-300 font-semibold text-ink">Call (740) 530-8790</a>
+                <a href="/contact" class="btn-primary mt-2 text-center py-3.5 rounded-2xl text-white font-semibold">Get a quote</a>
+            </div>
+        </div>
+    </div>
+    <!-- /md:nav -->
+    <main id="main" class="flex-1 flex items-center justify-center px-5 py-16 md:py-24">
+        <div class="max-w-lg text-center">
+            <div class="w-14 h-14 mx-auto mb-6 rounded-full bg-brand/10 flex items-center justify-center">
+                <svg class="w-7 h-7 text-brand-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/>
+                </svg>
+            </div>
+            <h1 class="heading-font text-3xl md:text-4xl font-semibold text-ink tracking-tight mb-4">Payment received. Thank you for choosing Mahoney Digital.</h1>
+            <p class="text-lg text-slate-600 mb-3 leading-relaxed">We appreciate your business.</p>
+            <p class="text-lg text-slate-600 mb-3 leading-relaxed">Stripe will email you a receipt.</p>
+            <p class="text-lg text-slate-600 mb-8 leading-relaxed">I'll follow up with next steps, usually within one business day.</p>
+            <a href="/" class="inline-flex items-center justify-center px-8 py-3.5 bg-ink hover:bg-slate-800 text-white font-semibold rounded-2xl">Back to the homepage</a>
+            <p class="mt-8 text-sm text-slate-600">Questions in the meantime? Call <a href="tel:+17405308790" class="text-brand-dark font-medium hover:underline">(740) 530-8790</a> or email <a href="mailto:hello@mahoneydigital.net" class="text-brand-dark font-medium hover:underline">hello@mahoneydigital.net</a>.</p>
+        </div>
+    </main>
+    <!-- md:footer -->
+    <footer class="bg-ink text-slate-300 text-sm pt-12 pb-10 mt-auto">
+        <div class="max-w-6xl mx-auto px-5 md:px-6 grid gap-8 md:grid-cols-3">
+            <div>
+                <a href="/" class="text-white font-semibold text-lg">Mahoney Digital</a>
+                <p class="mt-2 text-slate-400">Veteran-owned. Based in Chillicothe, Ohio.</p>
+                <p class="mt-4 flex flex-col gap-1">
+                    <a href="tel:+17405308790" class="text-white font-semibold hover:underline">(740) 530-8790</a>
+                    <a href="mailto:hello@mahoneydigital.net" class="hover:text-white">hello@mahoneydigital.net</a>
+                </p>
+            </div>
+            <div>
+                <p class="text-white font-semibold mb-3">Services</p>
+                <ul class="space-y-2">
+                    <li><a href="/websites" class="hover:text-white">Websites &amp; pricing</a></li>
+                    <li><a href="/tune-ups" class="hover:text-white">Free site check</a></li>
+                    <li><a href="/care-plans" class="hover:text-white">Monthly care</a></li>
+                    <li><a href="/local-search" class="hover:text-white">Local Search</a></li>
+                    <li><a href="/ai-services" class="hover:text-white">Lead tools</a></li>
+                    <li><a href="/work" class="hover:text-white">Sample builds</a></li>
+                </ul>
+            </div>
+            <div>
+                <p class="text-white font-semibold mb-3">More</p>
+                <ul class="space-y-2">
+                    <li><a href="/blog" class="hover:text-white">Blog</a></li>
+                    <li><a href="/contact" class="hover:text-white">Contact</a></li>
+                    <li><a href="/tech-help" class="hover:text-white">Home tech help</a></li>
+                    <li><a href="/privacy" class="hover:text-white">Privacy policy</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+    <!-- /md:footer -->
+    <!-- md:tail -->
+    <div class="lg:hidden fixed bottom-0 left-0 right-0 bg-white border-t border-slate-200 px-3 py-2.5 z-40 safe-bottom shadow-[0_-2px_10px_rgb(0,0,0,0.05)]">
+        <div class="flex gap-2">
+            <a href="tel:+17405308790" class="flex-1 py-3 min-h-[48px] flex items-center justify-center gap-2 text-sm font-semibold rounded-2xl border border-slate-300 text-ink"><i class="fas fa-phone text-xs" aria-hidden="true"></i> Call</a>
+            <a href="/contact" class="btn-primary flex-1 py-3 min-h-[48px] flex items-center justify-center text-sm font-semibold rounded-2xl text-white">Get a quote</a>
+            <button type="button" data-open-chat class="w-12 min-h-[48px] flex items-center justify-center rounded-2xl border border-slate-300 text-brand-dark" aria-label="Open chat"><i class="fas fa-comment-dots" aria-hidden="true"></i></button>
+        </div>
+    </div>
+    <script>
+        (function () {
+            var b = document.getElementById('mobile-menu-button'), m = document.getElementById('mobile-menu'), i = document.getElementById('menu-icon');
+            if (!b || !m) return;
+            function setOpen(open) {
+                m.classList.toggle('hidden', !open);
+                b.setAttribute('aria-expanded', open ? 'true' : 'false');
+                b.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+                i.classList.toggle('fa-bars', !open);
+                i.classList.toggle('fa-xmark', open);
+            }
+            b.addEventListener('click', function () { setOpen(m.classList.contains('hidden')); });
+            document.getElementById('mobile-menu-backdrop').addEventListener('click', function () { setOpen(false); });
+            document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setOpen(false); });
+            document.querySelectorAll('[data-open-chat]').forEach(function (btn) {
+                btn.addEventListener('click', function () { var f = document.querySelector('.md-chat-fab'); if (f) f.click(); });
+            });
+        })();
+    </script>
+    <script defer src="/assets/chatbot.js"></script>
+    <script defer src="/assets/vercel-insights.js"></script>
+    <!-- /md:tail -->
+</body>
+</html>

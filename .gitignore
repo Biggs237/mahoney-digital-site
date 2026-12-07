@@ -1,0 +1,40 @@
+# Dependencies
+node_modules/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Env / secrets (never commit)
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+# Local Netlify folder
+.netlify
+
+# Local dev / agent terminals (not project files)
+terminals/
+
+# Deploy tooling temp payloads (local only)
+.deploy-*
+.deploy-chunks/
+.mcp-deploy-args.json
+
+# OpenClaw Telegram polling state
+tools/.telegram_offset
+tools/.telegram_bot.lock
+tools/.telegram_last_reply.txt
+
+# Substack session / pending post (never commit)
+tools/.substack_pending.json
+tools/.substack_cookies.json

@@ -1,0 +1,21 @@
+User-agent: *
+Allow: /
+
+# Unlisted concept demos, direct link only, not for search indexing
+Disallow: /examples/castos-auto-repair
+Disallow: /examples/the-drain-doctor
+
+# Search and answer engine crawlers, explicit allow
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+Sitemap: https://mahoneydigital.net/sitemap.xml

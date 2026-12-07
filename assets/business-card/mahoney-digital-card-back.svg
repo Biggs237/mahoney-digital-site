@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="3.61in" height="2.11in" viewBox="0 0 1083 633">
+  <!-- Background -->
+  <rect width="1083" height="633" fill="#ffffff"/>
+  
+  <!-- Top accent bar -->
+  <rect y="0" width="1083" height="10" fill="#0d9488"/>
+  
+  <!-- Small logo mark top right -->
+  <rect x="960" y="48" width="64" height="64" rx="13" fill="#0b1120"/>
+  <text x="992" y="91" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="34" font-weight="700" fill="#ffffff">M</text>
+  
+  <!-- Name -->
+  <text x="64" y="95" font-family="Inter, system-ui, sans-serif" font-size="30" font-weight="700" fill="#0b1120">Jeremy Mahoney</text>
+  
+  <!-- Title -->
+  <text x="64" y="130" font-family="Inter, system-ui, sans-serif" font-size="15" fill="#64748b">Founder</text>
+  
+  <!-- Contact block -->
+  <text x="64" y="200" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#0f766e">(740) 530-8790</text>
+  <text x="64" y="235" font-family="Inter, system-ui, sans-serif" font-size="16" fill="#0f766e">hello@mahoneydigital.net</text>
+  <text x="64" y="270" font-family="Inter, system-ui, sans-serif" font-size="16" font-weight="600" fill="#0b1120">mahoneydigital.net</text>
+  
+  <!-- QR code placeholder (similar size to logo ~110px) -->
+  <!-- Replace this square with a real QR code image linking to https://mahoneydigital.net -->
+  <rect x="64" y="340" width="110" height="110" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="2"/>
+  <text x="119" y="400" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#64748b">QR</text>
+  <text x="119" y="418" text-anchor="middle" font-family="Inter, system-ui, sans-serif" font-size="10" fill="#94a3b8">Code</text>
+  
+  <!-- Location -->
+  <text x="64" y="560" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#64748b">Chillicothe, Ohio</text>
+</svg>
